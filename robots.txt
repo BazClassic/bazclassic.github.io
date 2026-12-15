@@ -3,5 +3,6 @@ Allow: /
 # Private app install sites: keep them out of search results
 Disallow: /su-needle-pwa/
 Disallow: /classic-car-garage/
+Disallow: /classic-car-service/
 
 Sitemap: https://bazclassic.github.io/sitemap.xml
