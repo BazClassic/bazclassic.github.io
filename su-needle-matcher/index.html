@@ -20,12 +20,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"SoftwareApplication","name":"SU Needle Matcher","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, Android, Windows, macOS (installable web app)","softwareVersion":"1.24c","description":"Interactive app for choosing and comparing SU carburettor needles on classic cars, with a symptom-based Mixture Resolver, fuel delivery by road speed and a lambda (AFR) page.","image":"https://bazclassic.github.io/img/og-su-needle-matcher.jpg","url":"https://bazclassic.github.io/su-needle-matcher/","author":{"@type":"Person","name":"Barry Shereston"},"publisher":{"@type":"Organization","name":"BazClassic","url":"https://bazclassic.github.io/"},"offers":{"@type":"Offer","price":"5.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://payhip.com/b/CniZm"}},
+{"@type":"SoftwareApplication","name":"SU Needle Matcher","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, Android, Windows, macOS (installable web app)","softwareVersion":"1.25c","description":"Interactive app for choosing and comparing SU carburettor needles on classic cars, with a symptom-based Mixture Resolver, fuel delivery by road speed, a lambda (AFR) page, and smarter richer and leaner suggestions that find the best spring needle and say when a fixed needle would fit better.","image":"https://bazclassic.github.io/img/og-su-needle-matcher.jpg","url":"https://bazclassic.github.io/su-needle-matcher/","author":{"@type":"Person","name":"Barry Shereston"},"publisher":{"@type":"Organization","name":"BazClassic","url":"https://bazclassic.github.io/"},"offers":{"@type":"Offer","price":"5.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://payhip.com/b/CniZm"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Do I need a lambda (AFR) meter?","acceptedAnswer":{"@type":"Answer","text":"No. With the Mixture Resolver you easily select from multiple choice how your car drives, and it works out rich or lean for you, then recommends the needle, jet setting and piston spring that will help put it right. If you do have a lambda meter, the Lambda page uses your readings instead."}},
 {"@type":"Question","name":"Which devices does it work on?","acceptedAnswer":{"@type":"Answer","text":"iPhone, iPad, Android phones and tablets, Windows and Mac. You add it to your Home Screen and it opens full screen like any other app."}},
 {"@type":"Question","name":"Does it work without a signal in the garage?","acceptedAnswer":{"@type":"Answer","text":"Yes. After the first online visit it works fully offline."}},
 {"@type":"Question","name":"Is there a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. It is a one-off £5.99."}},
+{"@type":"Question","name":"My car has spring-loaded needles. Will it tell me if a fixed needle would suit better?","acceptedAnswer":{"@type":"Answer","text":"Yes. The app looks for the best spring-loaded needle first, and if a fixed needle fits clearly better (or the other way round) it says so, and what converting needs."}},
 {"@type":"Question","name":"Which needles are included?","acceptedAnswer":{"@type":"Answer","text":"733 SU needles in six tables: 0.090 and 0.100 inch spring-loaded, and 0.090, 0.100, 0.125 and 3/16 inch fixed."}}
 ]}]}
 </script>
@@ -43,7 +44,7 @@
 <p class="intro">Special introductory price: just £5.99</p>
 <h1>SU Needle Matcher</h1>
 <p class="lead"><b>Easy to use, but powerful.</b> Find, compare and analyse SU carburettor needles in a few taps. Enter your lambda (AFR) readings to get your best needle match, or use the Mixture Resolver to work through how your car actually drives and let it find the needle for you.</p>
-<ul class="chips"><li>Find &amp; compare 733 needles</li><li>Lambda to needle</li><li>Mixture Resolver</li><li>Works offline</li></ul>
+<ul class="chips"><li>Find &amp; compare 733 needles</li><li>Lambda to needle</li><li>Best spring needle</li><li>Mixture Resolver</li><li>Works offline</li></ul>
 <a class="btn" href="https://payhip.com/b/CniZm">Buy now on Payhip</a><a class="btn ghost" href="#features">See what it does</a>
 <p class="price"><b>Special introductory price £5.99</b> · one-off · no subscription</p>
 </div>
@@ -60,8 +61,8 @@
 <img src="../img/resolver-result.jpg" width="480" height="443" alt="A recommended needle with jet and piston spring advice and a rich or lean verdict for each speed band" loading="lazy">
 </div>
 <div class="card"><h3>Find your needle</h3><p>Enter the needle you have, or the profile you want, and instantly see the closest matches from 733 SU needles.</p></div>
-<div class="card"><h3>Compare side by side</h3><p>Put needles head to head and see the richer and leaner alternatives at a glance, with clear graphs.</p></div>
-<div class="card"><h3>Analyse by road speed</h3><p>See exactly where a needle runs richer or leaner, from slow idle through cruise to full throttle, with rough road speeds.</p></div>
+<div class="card"><h3>Best spring needle, found for you</h3><p>Richer and leaner fuel delivery suggestions now include needles that match yours at the top and only change lower down, each with a colour bar showing where it gives more or less fuel. It also tells you if a fixed needle would fit better, and what converting needs.</p></div>
+<div class="card"><h3>Analyse by road speed</h3><p>Compare needles side by side and see exactly where each gives richer or leaner fuel delivery, from slow idle through cruise to full throttle, with rough road speeds.</p></div>
 <div class="card"><h3>Lambda to best match</h3><p>Got an AFR or lambda meter? Enter your readings for each band and the app finds your best real needle match.</p></div>
 <div class="card"><h3>Revise your target</h3><p>Nudge any part of the range richer or leaner and compare again straight away.</p></div>
 <div class="card"><h3>SU tuning help</h3><p>A worked example of sorting out a rich or lean problem, and which way each adjustment moves the mixture.</p></div>
@@ -72,7 +73,7 @@
 <h2>See it in action</h2>
 <p class="sub">Clear, friendly screens in light or dark mode, sized for a phone in the garage or a laptop on the bench.</p>
 <div class="shots">
-<figure><img src="../img/resolver-carb.jpg" width="480" height="515" alt="Choose your carburettor and current needle" loading="lazy"><figcaption>Start with your carb and current needle.</figcaption></figure>
+<figure><img src="../img/fuel-delivery-strip.jpg" width="480" height="330" alt="Fuel delivery bar display under a suggested needle: richer or leaner fuel delivery in each band, tapped open to show every station" loading="lazy"><figcaption>The fuel delivery bar under every suggestion: tap it for every station.</figcaption></figure>
 <figure><img src="../img/fuel-bands-chart.jpg" width="560" height="373" alt="Chart of fuel delivery richer or leaner by throttle band" loading="lazy"><figcaption>Richer or leaner at each stage of the throttle, at a glance.</figcaption></figure>
 <figure><img src="../img/jet-adjuster.jpg" width="560" height="461" alt="Interactive jet adjuster: move the jet up or down one flat and see the result" loading="lazy"><figcaption>Interactive jet adjuster: tap up or down a flat and see it move.</figcaption></figure>
 </div>
@@ -98,7 +99,7 @@
 <div class="pricebox">
 <span class="tag" style="margin:0 0 10px">SPECIAL INTRODUCTORY PRICE</span>
 <div class="big">£5.99</div>
-<p style="margin:6px 0 0;color:var(--mut)">One-off price, tax included · version 1.24c</p>
+<p style="margin:6px 0 0;color:var(--mut)">One-off price, tax included · version 1.25c</p>
 <ul><li>All features, including the Mixture Resolver</li><li>Illustrated PDF user guide</li><li>iPhone, iPad, Android, Windows and Mac</li><li>One-off price, no subscription</li></ul>
 <a class="btn" href="https://payhip.com/b/CniZm">Buy on Payhip</a>
 </div>
@@ -110,6 +111,7 @@
 <details><summary>Which devices does it work on?</summary><p>iPhone, iPad, Android phones and tablets, Windows and Mac. You add it to your Home Screen and it opens full screen like any other app.</p></details>
 <details><summary>Does it work without a signal in the garage?</summary><p>Yes. After the first online visit it works fully offline.</p></details>
 <details><summary>Is there a subscription?</summary><p>No. It is a one-off £5.99.</p></details>
+<details><summary>My car has spring-loaded needles. Will it tell me if a fixed needle would suit better?</summary><p>Yes. The app looks for the best spring-loaded needle first, and if a fixed needle fits clearly better (or the other way round) it says so, and what converting needs.</p></details>
 <details><summary>Which needles are included?</summary><p>733 SU needles in six tables: 0.090" and 0.100" spring-loaded, and 0.090", 0.100", 0.125" and 3/16" fixed.</p></details>
 <p class="note">The app is a guide to how needles compare and what to try next. Engines vary, and worn parts, air leaks or ignition faults can feel like a mixture problem, so always check the basics too.</p>
 </div></section>
